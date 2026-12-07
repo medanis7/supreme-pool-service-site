@@ -1,0 +1,205 @@
+{
+  "seo": {
+    "title": "Supreme Pool Service | Pool Cleaning & Repair in Port St. Lucie, FL",
+    "description": "Port St. Lucie's 4.9★ pool care team. Weekly pool cleaning, chemical balancing, equipment repairs and green-to-clean recovery. CPO certified, licensed & insured. Call 772-333-0287.",
+    "canonical": "https://supreme-pool-service.pages.dev/",
+    "ogImage": "images/client/after-crystal-clear-screened-pool.jpg",
+    "themeColor": "#041a33"
+  },
+  "business": {
+    "name": "Supreme Pool Service",
+    "shortName": "Supreme",
+    "tagline": "Port St. Lucie's trusted pool care",
+    "phoneDisplay": "772-333-0287",
+    "phoneHref": "tel:+17723330287",
+    "whatsapp": "https://wa.me/17723330287",
+    "email": "supremepoolspb@outlook.com",
+    "emailHref": "mailto:supremepoolspb@outlook.com",
+    "address": "421 SW Peach St, Port St. Lucie, FL 34983",
+    "city": "Port St. Lucie",
+    "state": "FL",
+    "zip": "34983",
+    "mapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJWQUoIPNuvgkRszdkAfl5-io",
+    "facebook": "https://www.facebook.com/p/Supreme-Pool-Service-61560813170986",
+    "instagram": "https://www.instagram.com/supremepools_pb",
+    "rating": "4.9",
+    "reviewCount": 33,
+    "owner": "Yadrian",
+    "hours": [
+      { "day": "Monday – Saturday", "time": "Open 24 Hours" },
+      { "day": "Sunday", "time": "Closed" }
+    ],
+    "logo": "images/client/supreme-logo.jpg",
+    "logoSmall": "images/client/supreme-logo-180.png"
+  },
+  "nav": [
+    { "label": "Services", "href": "#services" },
+    { "label": "Recent Work", "href": "#work" },
+    { "label": "Reviews", "href": "#reviews" },
+    { "label": "Service Area", "href": "#area" },
+    { "label": "FAQ", "href": "#faq" }
+  ],
+  "hero": {
+    "eyebrow": "Port St. Lucie · CPO Certified · Licensed & Insured",
+    "title": "A pool so clear,",
+    "titleAccent": "it feels like vacation.",
+    "subtitle": "Weekly cleaning, perfect water chemistry and honest equipment care from a local, owner-operated team. Serving Port St. Lucie and the Treasure Coast — Monday through Saturday, around the clock.",
+    "primaryCta": "Get My Free Quote",
+    "secondaryCta": "Call 772-333-0287",
+    "image": "images/client/after-crystal-clear-screened-pool.jpg",
+    "imageAlt": "A sparkling clean screened-in pool serviced by Supreme Pool Service in Port St. Lucie",
+    "badges": [
+      "4.9★ Google rating",
+      "33 five-star reviews",
+      "CPO certified",
+      "Licensed & insured"
+    ],
+    "stats": [
+      { "value": "4.9", "label": "Google rating", "suffix": "★" },
+      { "value": "33", "label": "Verified reviews" },
+      { "value": "24h", "label": "Mon–Sat availability" },
+      { "value": "100%", "label": "Local & owner-operated" }
+    ]
+  },
+  "trustbar": [
+    { "icon": "star", "text": "4.9 / 5 from 33 Google reviews" },
+    { "icon": "badge", "text": "CPO certified pool operator" },
+    { "icon": "shield", "text": "Licensed & insured" },
+    { "icon": "pin", "text": "Locally owned in Port St. Lucie" }
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": "Complete pool care, without the guesswork",
+    "intro": "One reliable local team for the weekly details and the bigger fixes. Every visit is about healthy water, protected equipment and a pool your family can actually enjoy.",
+    "items": [
+      {
+        "icon": "brush",
+        "title": "Weekly Pool Cleaning",
+        "desc": "A consistent weekly route that keeps your pool spotless — skimming, brushing, vacuuming and basket cleaning, done right every time.",
+        "bullets": ["Surface skimming & wall brushing", "Vacuuming & debris removal", "Filter & pump basket care"]
+      },
+      {
+        "icon": "flask",
+        "title": "Chemical Balancing",
+        "desc": "CPO-certified water care. We test, adjust and document your chemistry so the water stays clear, comfortable and safe to swim in.",
+        "bullets": ["Free chlorine & pH balancing", "Alkalinity & stabilizer checks", "Algae prevention & shock treatments"]
+      },
+      {
+        "icon": "wrench",
+        "title": "Equipment Repairs",
+        "desc": "Pumps, filters, heaters and automation diagnosed honestly and repaired properly — with clear options and no pressure.",
+        "bullets": ["Pump & motor diagnostics", "Filter cleaning & repairs", "Heater and valve service"]
+      },
+      {
+        "icon": "leaf",
+        "title": "Green-to-Clean Recovery",
+        "desc": "A swamp back to swimmable. Our recovery process clears algae, restores chemistry and gets your pool back in shape fast.",
+        "bullets": ["Algae assessment & treatment", "Shock, brush & filter cycles", "Follow-up until it's clear"]
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "Real results",
+    "heading": "Green to clean — the Supreme difference",
+    "intro": "These are real Port St. Lucie pools, photographed by our owner. Drag the slider to see what a proper recovery looks like.",
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "before": "images/client/before-algae-green-pool.jpg",
+    "after": "images/client/after-sparkling-clean-pool.jpg",
+    "caption": "Algae recovery · Port St. Lucie residence",
+    "galleryHeading": "Recent work from our route",
+    "gallery": [
+      { "src": "images/client/before-green-screened-pool.jpg", "alt": "Green pool before a Supreme Pool Service recovery", "caption": "Green-to-clean: initial assessment", "tag": "Before" },
+      { "src": "images/client/after-crystal-clear-screened-pool.jpg", "alt": "Crystal clear screened-in pool after professional service", "caption": "Crystal-clear screened lanai", "tag": "After" },
+      { "src": "images/client/before-dark-green-pool.jpg", "alt": "Neglected dark green pool requiring recovery", "caption": "Neglected pool, ready for recovery", "tag": "Before" },
+      { "src": "images/client/after-clear-turquoise-pool.jpg", "alt": "Turquoise pool water after chemical balancing", "caption": "Balanced, swim-ready water", "tag": "After" },
+      { "src": "images/client/before-algae-green-pool.jpg", "alt": "Algae-covered pool before treatment", "caption": "Heavy algae bloom", "tag": "Before" },
+      { "src": "images/client/after-sparkling-clean-pool.jpg", "alt": "Sparkling clean pool with clear blue water", "caption": "Recovered and sparkling", "tag": "After" }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why homeowners choose us",
+    "heading": "The care of a neighbor. The standards of a pro.",
+    "intro": "Supreme Pool Service is owner-operated by Yadrian, a CPO-certified pool professional who built this business on doing the job properly and standing behind it.",
+    "points": [
+      { "icon": "badge", "title": "CPO certified expertise", "text": "Certified pool operator training means your water chemistry and equipment are handled to professional standards — not guesswork." },
+      { "icon": "eye", "title": "Detail-obsessed service", "text": "Reviewers consistently mention the little things: clean baskets, brushed walls, balanced water and a pool that looks cared for." },
+      { "icon": "chat", "title": "Straight answers, fair pricing", "text": "Clear explanations of what your pool needs, what it costs and which equipment options make sense — with zero pressure." },
+      { "icon": "clock", "title": "Reliable, around the clock", "text": "A dependable weekly schedule and Mon–Sat 24-hour availability for the moments your pool can't wait." }
+    ],
+    "quote": "Once you meet Yadrian, you'll like him right away. He's a genuinely good guy who takes pride in what he does.",
+    "quoteSource": "Verified Google review · September 2026"
+  },
+  "reviews": {
+    "eyebrow": "Google reviews",
+    "heading": "33 reviews. A 4.9-star reputation.",
+    "intro": "Port St. Lucie homeowners keep coming back for the same reasons: reliability, professionalism and water that's always ready to swim.",
+    "items": [
+      { "stars": 5, "text": "Yadrian provides excellent weekly pool service and has been very reliable, professional, and knowledgeable. His communication is great, his pricing is fair, and you can tell he genuinely cares about helping his customers.", "meta": "Google review · September 2026" },
+      { "stars": 5, "text": "Professional, dependable, and easy to work with. The technicians are always courteous and keep our pool in perfect condition.", "meta": "Google review · July 2026" },
+      { "stars": 5, "text": "Excellent pool cleaning service with professional technicians and outstanding attention to detail. They keep our pool sparkling clean and perfectly maintained all year round.", "meta": "Google review · July 2026" }
+    ],
+    "ctaText": "Read all 33 reviews on Google",
+    "ctaHref": "https://www.google.com/maps/place/?q=place_id:ChIJWQUoIPNuvgkRszdkAfl5-io"
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "heading": "Three simple steps to a better pool",
+    "steps": [
+      { "num": "01", "title": "Tell us about your pool", "text": "Send a quick message on WhatsApp or call. Share your neighborhood, pool type and what's going on with the water." },
+      { "num": "02", "title": "Get an honest plan & quote", "text": "We assess your pool, explain exactly what it needs and give you a clear, fair quote — no pressure, no surprises." },
+      { "num": "03", "title": "Relax and enjoy clean water", "text": "We set a reliable service schedule and keep your pool balanced, clear and swim-ready week after week." }
+    ]
+  },
+  "area": {
+    "eyebrow": "Service area",
+    "heading": "Proudly serving Port St. Lucie & the Treasure Coast",
+    "intro": "Based on SW Peach St in Port St. Lucie, we care for residential and commercial pools throughout the area. Not sure if you're on our route? Send a quick message — we'll confirm.",
+    "areas": ["Port St. Lucie", "St. Lucie West", "Tradition", "Torino", "PGA Village", "Sandpiper Bay", "River Park", "Bayshore", "Lake Charles", "Newport Isles", "Fort Pierce", "Jensen Beach", "Stuart", "Vero Beach"],
+    "note": "Commercial accounts welcome · Free estimates · English & Spanish spoken"
+  },
+  "quote": {
+    "eyebrow": "Free quote",
+    "heading": "Let's get your pool on the schedule",
+    "intro": "Choose what you need and send it straight to our phone on WhatsApp. It takes about 30 seconds — no forms lost in an inbox.",
+    "services": ["Weekly Pool Cleaning", "Chemical Balancing", "Equipment Repair", "Green-to-Clean", "One-Time Service", "Not sure yet"],
+    "nameLabel": "Your name",
+    "namePlaceholder": "e.g. Maria Gonzalez",
+    "phoneLabel": "Phone (optional)",
+    "phonePlaceholder": "772-000-0000",
+    "neighborhoodLabel": "Neighborhood / city",
+    "neighborhoodPlaceholder": "e.g. Tradition, Port St. Lucie",
+    "notesLabel": "Tell us about your pool (optional)",
+    "notesPlaceholder": "Pool size, screen enclosure, current condition, anything we should know…",
+    "submit": "Send my request on WhatsApp",
+    "emailFallback": "Prefer email? Send it instead",
+    "disclaimer": "This opens WhatsApp with your message ready to send. No account or payment required. We typically reply the same day.",
+    "callText": "Or call us directly:",
+    "error": "Please add your name and neighborhood so we can route your request.",
+    "success": "Your message is ready in WhatsApp — just hit send and we'll take it from there."
+  },
+  "faq": {
+    "eyebrow": "Good questions",
+    "heading": "Before you book",
+    "items": [
+      { "q": "How much does weekly pool service cost in Port St. Lucie?", "a": "Every pool is different. Pricing depends on pool size, enclosure, tree coverage and the condition of your equipment. Send your details through the quote form or call 772-333-0287 for a clear, no-pressure quote." },
+      { "q": "Do you service commercial pools?", "a": "Yes. We care for both residential and commercial pools in Port St. Lucie and across the Treasure Coast." },
+      { "q": "What does a weekly visit include?", "a": "Skimming, brushing, vacuuming as needed, basket cleaning, water testing and chemical balancing. We also keep an eye on your pump, filter and other equipment so small issues don't become expensive ones." },
+      { "q": "Can you fix a green pool?", "a": "Absolutely. Green-to-clean recovery is one of our specialties. We assess the algae and water chemistry, treat the pool, clean the filter and follow up until the water is clear and balanced." },
+      { "q": "Are you licensed and insured?", "a": "Yes — Supreme Pool Service is licensed and insured, and our owner is a CPO (Certified Pool Operator). We're happy to answer any questions about credentials before you book." },
+      { "q": "What are your hours?", "a": "We're available Monday through Saturday, 24 hours a day. Sundays are reserved for family and rest. Reach us anytime on WhatsApp or by phone during the week." }
+    ]
+  },
+  "footer": {
+    "blurb": "Owner-operated pool cleaning, water care and equipment repair for Port St. Lucie and the Treasure Coast. CPO certified, licensed and insured.",
+    "quickLinks": [
+      { "label": "Weekly Pool Cleaning", "href": "#services" },
+      { "label": "Green-to-Clean", "href": "#work" },
+      { "label": "Equipment Repairs", "href": "#services" },
+      { "label": "Free Quote", "href": "#quote" }
+    ],
+    "legal": "© 2026 Supreme Pool Service. All rights reserved.",
+    "credit": "Website crafted for Supreme Pool Service · Port St. Lucie, FL"
+  },
+  "stickyCta": { "call": "Call", "quote": "Free Quote", "whatsapp": "WhatsApp" }
+}
